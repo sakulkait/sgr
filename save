@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuclear Energy</title>
+
+    <style>
+
+         .login {
+            text-align: right; /* จัดข้อความชิดขวา */
+            padding: 20px;
+        }
+
+        .login a {
+            text-decoration: none;
+            color: blue;
+            font-size: 18px;
+        }
+
+        .login a:hover {
+            
+            text-decoration: underline;
+        
+        }
+
+
+    
+    </style>
+</head>
+<body>
+    <div class="login">
+
+        <a href="login.html">log in</a>
+        
+    </div>
+    
+
+    <div class="header">
+        <h1>Fission vs Fusion – What Is the Difference?</h1>
+    </div>
+
+
+    <div class="img1">
+        <img src="https://sciencenotes.org/wp-content/uploads/2023/10/Fission-vs-Fusion.png" alt="" width="800" height="400">
+    
+    </div>
+    
+    
+
+</body>
+</html>
